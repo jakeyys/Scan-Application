@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "896768213899",
+    "project_id": "iscan-7c806",
+    "storage_bucket": "iscan-7c806.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896768213899:android:86d3112a225e430146658e",
+        "android_client_info": {
+          "package_name": "com.example.gcashscanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCom0SWQY8bwrArpVv-U3S9WaKfzKpaWZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
